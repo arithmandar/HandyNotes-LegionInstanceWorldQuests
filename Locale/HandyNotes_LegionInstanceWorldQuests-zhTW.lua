@@ -1,3 +1,6 @@
+-----------------------------------------------------------------------
+-- Locale for HandyNotes_LegionInstanceWorldQuests addon (zhTW)
+-----------------------------------------------------------------------
 local _G = getfenv(0)
 local LibStub = _G.LibStub
 
