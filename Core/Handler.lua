@@ -1,9 +1,7 @@
 -----------------------------------------------------------------------
--- Upvalued Lua API.
+-- Handler for HandyNotes_LegionInstanceWorldQuests addon
 -----------------------------------------------------------------------
--- Functions
 local _G = getfenv(0)
--- Libraries
 local string = _G.string
 local format = string.format
 local next, pairs, select = next, pairs, select
@@ -13,12 +11,8 @@ local IsQuestFlaggedCompleted = C_QuestLog.IsQuestFlaggedCompleted
 local GetTitleForQuestID = C_QuestLog.GetTitleForQuestID
 local GetItemInfo = C_Item.GetItemInfo
 local GetAchievementInfo, GetAchievementNumCriteria, GetAchievementCriteriaInfo = _G.GetAchievementInfo, _G.GetAchievementNumCriteria, _G.GetAchievementCriteriaInfo
-
 local WorldMapTooltip = GameTooltip
 
--- ----------------------------------------------------------------------------
--- AddOn namespace.
--- ----------------------------------------------------------------------------
 local FOLDER_NAME, private = ...
 
 local LibStub = _G.LibStub
